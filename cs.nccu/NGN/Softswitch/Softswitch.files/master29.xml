@@ -1,0 +1,212 @@
+<xml xmlns:v="urn:schemas-microsoft-com:vml"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:p="urn:schemas-microsoft-com:office:powerpoint"
+ xmlns:oa="urn:schemas-microsoft-com:office:activation">
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="57"/>
+ </o:shapelayout><p:colorscheme
+  colors="#ffffff,#000000,#808080,#330066,#cccc00,#669999,#7e9ce8,#d8d8ec"/>
+ <v:background id="_x0000_s58369" o:bwmode="white" fillcolor="white [0]">
+  <v:fill color2="#699 [5]"/>
+ </v:background><p:shaperange id="_x0000_s58370">
+  <v:line id="_x0000_s58370" style='position:absolute' from="627pt,12pt" to="627pt,132pt"
+   strokecolor="black [1]">
+   <v:shadow color="gray [2]"/>
+  </v:line></p:shaperange>
+ <p:shaperange id="_x0000_m58371">
+  <v:shapetype id="_x0000_m58371" style='position:absolute;left:36pt;top:9.625pt;
+   width:594pt;height:102pt;v-text-anchor:bottom' coordsize="21600,21600"
+   o:master="" o:spt="1" path="m,l,21600r21600,l21600,xe" filled="f"
+   fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+   <v:fill color2="white [0]" o:detectmouseclick="t"/>
+   <v:stroke joinstyle="miter" o:forcedash="t"/>
+   <v:shadow color="gray [2]"/>
+   <v:path gradientshapeok="t" o:connecttype="rect"/>
+   <o:lock v:ext="edit" grouping="t"/>
+   <p:placeholder type="title"/>
+  </v:shapetype></p:shaperange>
+ <p:shaperange id="_x0000_m58372">
+  <v:shapetype id="_x0000_m58372" style='position:absolute;left:36pt;top:135.375pt;
+   width:9in;height:347.375pt' coordsize="21600,21600" o:master="" o:spt="1"
+   path="m,l,21600r21600,l21600,xe" filled="f" fillcolor="#cc0 [4]" stroked="f"
+   strokecolor="black [1]">
+   <v:fill color2="white [0]" o:detectmouseclick="t"/>
+   <v:stroke joinstyle="miter" o:forcedash="t"/>
+   <v:shadow color="gray [2]"/>
+   <v:path gradientshapeok="t" o:connecttype="rect"/>
+   <o:lock v:ext="edit" grouping="t"/>
+   <p:placeholder type="body" position="1"/>
+  </v:shapetype></p:shaperange>
+ <p:shaperange id="_x0000_s58373">
+  <v:shapetype id="_x0000_s58373" style='position:absolute;left:36pt;top:492pt;
+   width:168pt;height:36pt' coordsize="21600,21600" o:master="" o:spt="1"
+   path="m,l,21600r21600,l21600,xe" filled="f" fillcolor="#cc0 [4]" stroked="f"
+   strokecolor="black [1]">
+   <v:fill color2="white [0]" o:detectmouseclick="t"/>
+   <v:stroke joinstyle="miter" o:forcedash="t"/>
+   <v:shadow color="gray [2]"/>
+   <v:path gradientshapeok="t" o:connecttype="rect"/>
+   <o:lock v:ext="edit" grouping="t"/>
+   <p:placeholder type="dateTime" position="2" size="half"/>
+  </v:shapetype></p:shaperange>
+ <p:shaperange id="_x0000_s58374">
+  <v:shapetype id="_x0000_s58374" style='position:absolute;left:246pt;top:492pt;
+   width:228pt;height:36pt' coordsize="21600,21600" o:master="" o:spt="1"
+   path="m,l,21600r21600,l21600,xe" filled="f" fillcolor="#cc0 [4]" stroked="f"
+   strokecolor="black [1]">
+   <v:fill color2="white [0]" o:detectmouseclick="t"/>
+   <v:stroke joinstyle="miter" o:forcedash="t"/>
+   <v:shadow color="gray [2]"/>
+   <v:path gradientshapeok="t" o:connecttype="rect"/>
+   <o:lock v:ext="edit" grouping="t"/>
+   <p:placeholder type="footer" position="3" size="quarter"/>
+  </v:shapetype></p:shaperange>
+ <p:shaperange id="_x0000_s58375">
+  <v:shapetype id="_x0000_s58375" style='position:absolute;left:516pt;top:492pt;
+   width:168pt;height:36pt' coordsize="21600,21600" o:master="" o:spt="1"
+   path="m,l,21600r21600,l21600,xe" filled="f" fillcolor="#cc0 [4]" stroked="f"
+   strokecolor="black [1]">
+   <v:fill color2="white [0]" o:detectmouseclick="t"/>
+   <v:stroke joinstyle="miter" o:forcedash="t"/>
+   <v:shadow color="gray [2]"/>
+   <v:path gradientshapeok="t" o:connecttype="rect"/>
+   <o:lock v:ext="edit" grouping="t"/>
+   <p:placeholder type="slideNumber" position="4" size="quarter"/>
+  </v:shapetype></p:shaperange>
+ <p:shaperange id="_x0000_s58376">
+  <v:group id="_x0000_s58376" style='position:absolute;left:642pt;top:12pt;
+   width:62.375pt;height:102pt' coordorigin="5136,960" coordsize="528,864">
+   <v:oval id="_x0000_s58377" style='position:absolute;left:5136;top:960;
+    width:80;height:80;mso-wrap-style:none;v-text-anchor:middle' fillcolor="#306 [3]"
+    stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58378" style='position:absolute;left:5248;
+    top:960;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58379" style='position:absolute;left:5360;
+    top:960;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58380" style='position:absolute;left:5136;
+    top:1072;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58381" style='position:absolute;left:5248;
+    top:1072;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58382" style='position:absolute;left:5360;
+    top:1072;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58383" style='position:absolute;left:5472;
+    top:1072;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58384" style='position:absolute;left:5136;
+    top:1184;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58385" style='position:absolute;left:5248;
+    top:1184;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58386" style='position:absolute;left:5360;
+    top:1184;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58387" style='position:absolute;left:5472;
+    top:1184;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58388" style='position:absolute;left:5584;
+    top:1184;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58389" style='position:absolute;left:5136;
+    top:1296;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#306 [3]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58390" style='position:absolute;left:5248;
+    top:1296;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58391" style='position:absolute;left:5360;
+    top:1296;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58392" style='position:absolute;left:5472;
+    top:1296;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58393" style='position:absolute;left:5136;
+    top:1408;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58394" style='position:absolute;left:5248;
+    top:1408;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58395" style='position:absolute;left:5360;
+    top:1408;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58396" style='position:absolute;left:5472;
+    top:1408;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58397" style='position:absolute;left:5584;
+    top:1408;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#d8d8ec [7]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58398" style='position:absolute;left:5136;
+    top:1520;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#699 [5]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58399" style='position:absolute;left:5248;
+    top:1520;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58400" style='position:absolute;left:5360;
+    top:1520;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58401" style='position:absolute;left:5472;
+    top:1520;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#d8d8ec [7]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58402" style='position:absolute;left:5136;
+    top:1632;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58403" style='position:absolute;left:5248;
+    top:1632;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#cc0 [4]" stroked="f" strokecolor="black [1]">
+    <v:fill color2="white [0]"/>
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58404" style='position:absolute;left:5360;
+    top:1632;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#d8d8ec [7]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58405" style='position:absolute;left:5472;
+    top:1632;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#d8d8ec [7]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58406" style='position:absolute;left:5248;
+    top:1744;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#d8d8ec [7]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval><v:oval id="_x0000_s58407" style='position:absolute;left:5472;
+    top:1744;width:80;height:80;mso-wrap-style:none;v-text-anchor:middle'
+    fillcolor="#d8d8ec [7]" stroked="f" strokecolor="black [1]">
+    <v:shadow color="gray [2]"/>
+   </v:oval></v:group></p:shaperange>
+</xml>
