@@ -1,0 +1,18 @@
+啟榮，
+
+Pruning Area 名稱不太適當，可考慮改為 Priority Zone.
+
+得到 Priority Zone 之後，可以有兩個作法
+
+1.  將 Priority Zone 以外的edge 全部刪掉，變成另一個 reduced graph
+
+    然後，利用 Optimal Algorithm 或 A*  Algorithm 去解
+
+2. 援用原有的graph (size 較大)
+  
+   然後修改A* algorithm, 在找路時，將 Priority Zone 內的edge 　提高優先度
+
+
+如果有兩個reduced graph, 　應該分別取名，例如 Canonical graph and Priority graph
+
+--Yao-Nan
