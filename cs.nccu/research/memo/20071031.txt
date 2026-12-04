@@ -1,0 +1,5 @@
+有了init solution之後呢?
+Method 1. 起點、終點接上init solution
+Method 2. 以init solution的距離作為Heuristic 的參考
+Method 3. Back tracking 找second solution (local optimal)
+Method 4. 利用基因演算法的突變

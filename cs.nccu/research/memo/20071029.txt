@@ -1,0 +1,12 @@
+評量的指標
+Greedy 的相對，什麼是Non-Greedy ?
+Greedy的定義? 沒有Backtracking!
+每一種演算法都要挑最好的，沒有挑差的演算法；
+不要用業界的習慣用語，要精準的使用學術上正確的名稱
+Objective function是什麼?
+能不能找一個好的Heuristic function?
+initial solution找出來後，如果時間足夠，可以再back-tracking 找其它更好的方案
+爬山式演算法，local-optimal solution
+要有好的 initial solution
+基因演算法 突變、演化、交配、雜交
+Adj-array要有weight，因為是要找路徑，路徑不可能沒有weight
